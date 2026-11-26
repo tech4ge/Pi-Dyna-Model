@@ -170,3 +170,8 @@ The test suite in `tests/trigger.test.ts` covers the fold semantics (successful/
 ## License
 
 MIT
+
+---
+
+Built and used in production by [Tech4ge](https://tech4ge.au) — managed agentic systems for Australian mid-market businesses. We run our own company on these tools.
+
